@@ -75,6 +75,7 @@ Current project slugs:
 | --- | --- |
 | `dqi-circuit` | DQI-Circuit |
 | `qiix` | Qiix |
+| `legal-knowledge-graph` | Thai Legal Knowledge Graph |
 | `check-id` | ID Checker |
 | `deep-asr-pipeline` | Deep Speech Data Pipeline |
 | `phonetic-alignment` | Phonetic Alignment |

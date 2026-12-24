@@ -90,6 +90,14 @@ export const PROJECTS_QUANTUM = [
 
 export const PROJECTS_AI = [
   {
+    name: 'Thai Legal Knowledge Graph',
+    slug: 'legal-knowledge-graph',
+    year: 2026,
+    types: ['professional'],
+    body: 'Data platform that turns public Thai legal documents into searchable data for people and AI assistants. Airflow pipelines handle scraping, OCR, law parsing and LLM extraction into Neo4j and PostgreSQL. In active development.',
+    stack: ['Airflow', 'Neo4j', 'PostgreSQL', 'MinIO', 'OCR', 'LLM Extraction', 'MCP', 'Data Engineering'],
+  },
+  {
     name: 'ID Checker',
     slug: 'check-id',
     year: 2026,
