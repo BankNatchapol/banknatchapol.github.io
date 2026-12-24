@@ -1,5 +1,11 @@
 import { SectionLabel } from '../components/SectionLabel'
-import { EXPERIENCE_PROFESSIONAL, EXPERIENCE_EDUCATION, EXPERIENCE_RESEARCH } from '../site.config'
+import {
+  CERTIFICATIONS,
+  EXPERIENCE_COMMUNITY,
+  EXPERIENCE_EDUCATION,
+  EXPERIENCE_PROFESSIONAL,
+  EXPERIENCE_RESEARCH,
+} from '../site.config'
 
 const DOT_COLORS = [
   { color: 'var(--blue-300)', orgColor: 'var(--blue-500)' },
@@ -7,7 +13,19 @@ const DOT_COLORS = [
   { color: 'var(--sage-300)', orgColor: 'var(--sage-500)' },
 ]
 
-interface Entry { period: string; role: string; org: string }
+interface Entry { period: string; role: string; org: string; points?: string[] }
+
+function PointList({ points }: { points: string[] }) {
+  return (
+    <ul style={{
+      fontFamily: 'var(--font-body)', fontSize: '15px', lineHeight: 1.6,
+      color: 'var(--ink-700)', margin: '10px 0 0', paddingLeft: '20px',
+      display: 'flex', flexDirection: 'column', gap: '4px',
+    }}>
+      {points.map((point) => <li key={point}>{point}</li>)}
+    </ul>
+  )
+}
 
 function TimelineGroup({
   label, entries, accentColor,
@@ -51,6 +69,7 @@ function TimelineGroup({
               fontFamily: 'var(--font-hand)', fontSize: '22px',
               color: DOT_COLORS[i % DOT_COLORS.length].orgColor, lineHeight: 1.1,
             }}>{entry.org}</div>
+            {entry.points && <PointList points={entry.points} />}
           </div>
         ))}
       </div>
@@ -84,6 +103,18 @@ export function Experience() {
           entries={EXPERIENCE_EDUCATION}
           accentColor="var(--blue-500)"
         />
+        <TimelineGroup
+          label="Community"
+          entries={EXPERIENCE_COMMUNITY}
+          accentColor="var(--terra-500)"
+        />
+        <div>
+          <div style={{
+            fontFamily: 'var(--font-hand)', fontSize: '19px',
+            color: 'var(--sage-500)', letterSpacing: '0.01em',
+          }}>Certifications</div>
+          <PointList points={CERTIFICATIONS} />
+        </div>
       </div>
     </section>
   )

@@ -180,7 +180,8 @@ export const SKILLS_TECH: string[] = [
   'Qiskit', 'Cirq', 'PennyLane',
   'HuggingFace', 'FastAPI',
   'LangChain', 'RAG', 'Vector Databases',
-  'TTS', 'ASR', 'G2P',
+  'Airflow', 'PostgreSQL', 'Neo4j', 'MinIO',
+  'TTS', 'ASR', 'G2P', 'OCR',
   'Docker', 'Git', 'LaTeX', 'Linux', 'CI/CD',
   'AWS', 'GCP', 'Azure'
 ]
@@ -202,6 +203,10 @@ export const SKILLS_CONCEPTS: string[] = [
   'Phonetics',
 
   'Data Engineering',
+  'Data Pipelines',
+  'Web Scraping',
+  'Data Quality',
+  'Knowledge Graphs',
   'MLOps',
 
   'Loop Engineering',
@@ -288,23 +293,38 @@ export const AWARDS = [
 
 // ------------------------------------------------------------
 // EXPERIENCE / CV  (Section 05)
-// Three separate lists — rendered as labelled groups in the timeline.
+// Separate lists, rendered as labelled groups in the timeline.
+// points — optional short bullets shown under a role
 // ------------------------------------------------------------
 export const EXPERIENCE_PROFESSIONAL = [
   {
     period: '2026 — now',
     role: 'AI Engineer',
     org: 'Finema Co., Ltd',
+    points: [
+      'Design and build a Neo4j knowledge graph with hybrid retrieval',
+      'Lead the data team managing 1M+ files: scraping, daily Airflow pipelines, cleaning and quality control',
+      'Build OCR systems and AI-agent workflows for document extraction and validation',
+    ],
   },
   {
     period: '2024 — 2025',
     role: 'AI Engineer',
     org: 'DeepCapital Thailand',
+    points: [
+      'Built and deployed a Thai text-to-speech system with voice cloning',
+      'Led development of a Thai G2P model and its phonetic data pipeline',
+      'Built a parallel audio pipeline for denoising, ASR and segmentation, plus a custom Thai speech aligner',
+    ],
   },
   {
     period: '2022 — 2024',
     role: 'AI Engineer',
     org: 'Freelance',
+    points: [
+      'Built LLM apps for resume extraction and novel writing',
+      'Built a real-time character chatbot for live streams, cutting response time from minutes to seconds',
+    ],
   },
 ]
 
@@ -326,15 +346,44 @@ export const EXPERIENCE_RESEARCH = [
     period: '2024 — 2026',
     role: 'Research Assistant',
     org: 'Advancing Quantum Architecture Group, Keio University',
+    points: [
+      'Studied practical implementations of quantum optimization algorithms and led group research projects',
+      'Teaching assistant for Quantum Information Processing and Quantum Network Engineering',
+    ],
   },
   {
     period: '2021 — 2024',
     role: 'Research Assistant',
     org: 'Quantum Optics Lab, Thammasat University',
+    points: [
+      'Implemented continuous-variable quantum neural networks for photonic systems',
+      'Reduced circuit gate counts and depth with ZX-calculus',
+    ],
   },
   {
     period: '2020 — 2023, 2026 — now',
     role: 'Research Assistant',
     org: 'Quantum Computing & Information Research Centre, KMUTT',
+    points: [
+      'Researched quantum optimization algorithms, communication protocols and benchmarking',
+    ],
   },
+]
+
+export const EXPERIENCE_COMMUNITY = [
+  {
+    period: '2022 — now',
+    role: 'Qiskit Advocate',
+    org: 'IBM Quantum Qiskit community, Thailand',
+    points: [
+      'Organize and host Qiskit and quantum computing events across Thailand',
+    ],
+  },
+]
+
+export const CERTIFICATIONS: string[] = [
+  'Claude Certified Architect – Foundations (CCAR-F)',
+  'IBM Certified Associate Developer – Quantum Computation using Qiskit v0.2X',
+  'Microsoft Azure Fundamentals (AZ-900)',
+  'TensorFlow Developer Certification',
 ]
